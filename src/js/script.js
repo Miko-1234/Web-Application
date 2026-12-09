@@ -7,12 +7,12 @@ let everyDaySpendingPerPet = 2.4;
 let daysSurvived = 0;
 //console.log("Text", variable) allows you to write to the console
 
-console.log("User Name", userName);
-console.log("User Age", userAge);
-console.log("User Pets", userPets);
-console.log("User Balance", userBalance);
-console.log("Everyday Spending per Pet", everyDaySpendingPerPet);
-console.log("Days survived", daysSurvived);
+console.log("User Name:", userName);
+console.log("User Age:", userAge);
+console.log("User Pets:", userPets);
+console.log("User Balance:", userBalance);
+console.log("Everyday Spending per Pet:", everyDaySpendingPerPet);
+console.log("Days survived:", daysSurvived);
 
 while (userBalance > 0) {
   let spending = EVERY_DAY_SPENDING + everyDaySpendingPerPet * userPets.length;
@@ -20,14 +20,14 @@ while (userBalance > 0) {
   daysSurvived++;
 }
 
-console.log("User have sufficient money for " + daysSurvived + " days");
+console.log("Days the user can survive on their balance:", daysSurvived);
 
 function nameVertical(name) {
   name = String(name);
-  console.log(name);
+  console.log("Name:", name);
 
-  for (i = 0; i < name.length; i++) {
-    console.log(name.charAt(i));
+  for (x = 0; x < name.length; x++) {
+    console.log("Name character:", name.charAt(x));
   }
 }
 // Sarah for example
@@ -63,10 +63,48 @@ compareVariables(5, 5); // gleicher Wert und Typ
 compareVariables(5, "5"); // gleicher Wert nach Typumwandlung
 compareVariables(5, "8"); // unterschiedliche Werte
 
-function fibonacci(n) {
-        //…
- }
+function fibonacci(length) {
+  let current = 0;
+  let next = 1;
+  const sequence = [];
+
+  while (sequence.length < length) {
+    sequence.push(current);
+
+    const previous = current;
+    current = next;
+    next = previous + current;
+  }
+
+  return sequence;
+}
 
 // After completing the function pass different numbers instead of n and test the result.
 
-fibonacci(n);
+console.log("Fibonacci sequence:", fibonacci(9));
+
+let courses = ["WAD", "SoftwareEngineering", "WebSecurity", "OOP"];
+let i = 0;
+
+for (;;) {
+  if (i >= courses.length) {
+    break;
+  }
+  console.log("Course:", courses[i]);
+  i++;
+  //code to be added only here
+}
+
+function countEven(numberArray) {
+  let count = 0;
+  for (let c = 0; c < numberArray.length; c++) {
+    if(numberArray[c] % 2  === 0){
+        count++;
+    }
+  }
+  console.log("Number of even values:", count);
+}
+
+const numbers = [0, 1, 2, 3, 4, 5, 6, 8, 11, -2];
+
+countEven(numbers); // Erwartete Ausgabe: 6
