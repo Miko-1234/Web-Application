@@ -4,12 +4,14 @@ This repository contains my work for Practical 4 of the Web Application course i
 
 ## Current practical
 
-- **Practical:** 4
+- **Practical:** 4 of 14
 - **Branch:** `practical-4`
+- **Status:** Completed
 
 ## Git workflow
 
 Each practical is completed on its own Git branch.
+The `main` branch contains the progress overview for all 14 practicals.
 
 To switch to this practical:
 
